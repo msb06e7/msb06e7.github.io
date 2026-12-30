@@ -1,20 +1,19 @@
-- title: General Information
-  type: map
-  contents:
-    - name: Full Name
-      value: Minseok Baek
-    - name: Affiliation
-      value: Undergraduate Student in Mathematics, Inha University
-    - name: Email
-      value: msb06e7@gmail.com
-    - name: GitHub
-      value: https://github.com/msb06e7
-    - name: Languages
-      value: Korean, English
-
-- title: Education
-  type: time_table
-  contents:
-    - title: B.S. in Mathematics (Leave of Absence)
-      institution: Inha University, Incheon, Republic of Korea
-      year: 2024 - Present
+cv:
+  name: Minseok Baek
+  label: Undergraduate Student in Mathematics
+  location: Incheon, Republic of Korea
+  email: msb06e7@gmail.com
+  website: https://msb06e7.github.io
+  social_networks:
+    - network: GitHub
+      username: msb06e7
+  sections:
+    summary:
+      - Undergraduate student majoring in Mathematics at Inha University, currently serving in the military in the Republic of Korea.
+    education:
+      - institution: Inha University
+        area: Mathematics
+        degree: B.S. (Leave of Absence)
+        location: Incheon, Republic of Korea
+        start_date: 2024-03
+        end_date: present
