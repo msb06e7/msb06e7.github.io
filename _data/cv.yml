@@ -8,8 +8,6 @@ cv:
     - network: GitHub
       username: msb06e7
   sections:
-    Professional Summary:
-      - Undergraduate student majoring in Mathematics at Inha University, currently serving in the military in the Republic of Korea.
     Education:
       - institution: Inha University
         area: Mathematics
@@ -18,5 +16,4 @@ cv:
         start_date: 2024-03
         end_date: present
         highlights:
-          - Completed coursework in Calculus, Analysis, Linear Algebra, Numerical Analysis, and Statistics.
-          - Military service (Leave of Absence): Dec 2025 – Jun 2027 (Expected).
+          - "Military service (Leave of Absence): Dec 2025 – Jun 2027 (Expected)."
