@@ -8,9 +8,9 @@ cv:
     - network: GitHub
       username: msb06e7
   sections:
-    summary:
+    Summary:
       - Undergraduate student majoring in Mathematics at Inha University, currently serving in the military in the Republic of Korea.
-    education:
+    Education:
       - institution: Inha University
         area: Mathematics
         degree: B.S. (Leave of Absence)
