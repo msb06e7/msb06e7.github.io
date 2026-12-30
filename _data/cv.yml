@@ -1,15 +1,13 @@
 cv:
   name: Minseok Baek
   label: Undergraduate Student in Mathematics
-  location: Incheon, Republic of Korea
+  location: Incheon, KR
   email: msb06e7@gmail.com
   website: https://msb06e7.github.io
   social_networks:
     - network: GitHub
       username: msb06e7
   sections:
-    Summary:
-      - Undergraduate student majoring in Mathematics at Inha University, currently serving in the military in the Republic of Korea.
     Education:
       - institution: Inha University
         area: Mathematics
