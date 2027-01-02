@@ -20,10 +20,10 @@ cv:
 
     Skills:
       - name: Programming & Tools
-        value: LaTeX, MATLAB, Python
+        details: LaTeX, MATLAB, Python
 
     Languages:
       - name: Korean
-        value: Native
+        details: Native
       - name: English
-        value: Intermediate
+        details: Intermediate
