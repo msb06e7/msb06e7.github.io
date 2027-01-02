@@ -24,6 +24,6 @@ cv:
 
     Languages:
       - name: Korean
-        details: Native
+        summary: Native
       - name: English
-        details: Intermediate
+        summary: Intermediate
