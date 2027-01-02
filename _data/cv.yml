@@ -19,11 +19,11 @@ cv:
           - "Military service (Leave of Absence): Dec 2025 – Jun 2027 (Expected)."
 
     Skills:
-      - label: Programming & Tools
-        details: LaTeX, MATLAB, Python
+      - name: Programming & Tools
+        value: LaTeX, MATLAB, Python
 
     Languages:
-      - label: Korean
-        details: Native
-      - label: English
-        details: Intermediate
+      - name: Korean
+        value: Native
+      - name: English
+        value: Intermediate
