@@ -20,7 +20,9 @@ cv:
 
     Skills:
       - name: Programming & Tools
-        details: LaTeX, MATLAB, Python
+        level: ""
+        icon: fa-solid fa-hashtag
+        keywords: "LaTeX, MATLAB, Python"
 
     Languages:
       - name: Korean
